@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entradas y Salidas JS</title>
+</head>
+<style>
+    @font-face {
+        font-family: 'MiFuente';
+        src: url('fonts/MelonFruit.otf');
+        font-weight: normal;
+        font-style: normal;
+
+    }
+
+    @font-face {
+        font-family: 'Fuente';
+        src: url('fonts/Dh\ Pafigo\ DEMO.otf');
+        font-weight: normal;
+        font-style: normal;
+
+    }
+
+    html {
+        background-color: white;
+    }
+    h1 {
+        text-align: center;
+        font-family: 'MiFuente', sans-serif;
+        font-size: 65px;
+        text-shadow: rgb(255, 255, 255) 2px 2px 2px;
+    }
+
+    header {
+        background-color: #8CDDCE ;
+        size: 100%;
+        padding: 10px;
+    }
+
+    .botones {
+        border-radius: 3px;
+        background-color: #79C6C6;
+        padding: 3px;
+        font-size: 30px;
+        font-family: 'Fuente';
+
+        }
+
+    .botones:hover {
+            background-color: #97d9d9;
+            color: #343434;
+        }
+    .contenedor {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 50px;
+        padding-right: 50px;
+        padding-bottom: 0;
+    }
+
+    .imagen {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+</style>
+<body>
+    <header>
+    <h1>Entradas y Salidas en JavaScript</h1>
+    </header>
+<div class="contenedor">
+    <h3 class="botones" id="saludo"> Saludo al usuario</h3>
+    <h3 class="botones" id="area"> Área de un rectángulo</h3>
+    <h3 class="botones" id="tema"> Tema </h3>
+</div>
+
+<div class="imagen">
+<img src="imagenes/oikawa2.jpg" alt="imagen" width="250px" >
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
